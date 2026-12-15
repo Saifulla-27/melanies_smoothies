@@ -2,3 +2,4 @@
 streamlit[snowflake]
 snowflake-snowpark-python
 streamlit
+requests
