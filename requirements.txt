@@ -1,2 +1,4 @@
 # requirements.txt
 streamlit[snowflake]
+snowflake-snowpark-python
+streamlit
